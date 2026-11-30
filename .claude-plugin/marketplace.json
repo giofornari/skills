@@ -61,7 +61,7 @@
     {
       "name": "3-pack-design",
       "source": "./plugins/3-pack-design",
-      "description": "Design: impeccable, taste-skill, emil-kowalski-skills, ui-ux-pro-max, made-to-stick, benjitaylor-skills, awwwards-mcp, awwwards-skills",
+      "description": "Design: impeccable, taste-skill, emil-kowalski-skills, ui-ux-pro-max, made-to-stick, benjitaylor-skills, awwwards-mcp, awwwards-skills, frontend-atlas, taste-variants",
       "category": "Design",
       "tags": [
         "pack"
@@ -74,13 +74,15 @@
         "made-to-stick",
         "benjitaylor-skills",
         "awwwards-mcp",
-        "awwwards-skills"
+        "awwwards-skills",
+        "frontend-atlas",
+        "taste-variants"
       ]
     },
     {
       "name": "4-pack-design-advanced",
       "source": "./plugins/4-pack-design-advanced",
-      "description": "Design Advanced: threejs-skills, ux-heuristics, steve-jobs-design-review, hallmark",
+      "description": "Design Advanced: threejs-skills, ux-heuristics, steve-jobs-design-review, hallmark, web3d-craft, blender-3d",
       "category": "Design Advanced",
       "tags": [
         "pack"
@@ -89,7 +91,9 @@
         "threejs-skills",
         "ux-heuristics",
         "steve-jobs-design-review",
-        "hallmark"
+        "hallmark",
+        "web3d-craft",
+        "blender-3d"
       ]
     },
     {
@@ -847,6 +851,391 @@
       "strict": false,
       "skills": [
         "./skills"
+      ]
+    },
+    {
+      "name": "aws-core",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/aws/agent-toolkit-for-aws.git",
+        "path": "plugins/aws-core"
+      },
+      "description": "AWS agent skills: CDK, CloudFormation, IAM, serverless, databases, networking, observability, Bedrock, Well-Architected.",
+      "category": "Cloud",
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "gstack",
+      "source": {
+        "source": "github",
+        "repo": "garrytan/gstack"
+      },
+      "description": "Garry Tan's gstack workflow skills: plan reviews, QA, code review, ship and deploy, design review. Needs gstack's own setup for browse and QA.",
+      "category": "Fundamentals",
+      "strict": false,
+      "skills": [
+        "./autoplan",
+        "./benchmark",
+        "./browse",
+        "./canary",
+        "./careful",
+        "./codex",
+        "./context-restore",
+        "./context-save",
+        "./design-consultation",
+        "./design-html",
+        "./design-review",
+        "./design-shotgun",
+        "./devex-review",
+        "./document-release",
+        "./freeze",
+        "./gstack-upgrade",
+        "./guard",
+        "./health",
+        "./land-and-deploy",
+        "./learn",
+        "./office-hours",
+        "./pair-agent",
+        "./plan-ceo-review",
+        "./plan-design-review",
+        "./plan-devex-review",
+        "./plan-eng-review",
+        "./qa",
+        "./qa-only",
+        "./review",
+        "./setup-browser-cookies",
+        "./setup-deploy",
+        "./ship",
+        "./openclaw/skills/gstack-openclaw-ceo-review",
+        "./openclaw/skills/gstack-openclaw-office-hours",
+        "./openclaw/skills/gstack-openclaw-retro"
+      ],
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "paseo-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/getpaseo/paseo.git",
+        "path": "skills"
+      },
+      "description": "Paseo agent orchestration: hand off, advise and run committees of agents.",
+      "category": "Fundamentals",
+      "strict": false,
+      "skills": [
+        "./paseo",
+        "./paseo-advisor",
+        "./paseo-committee",
+        "./paseo-handoff"
+      ],
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "rtk-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/rtk-ai/rtk.git",
+        "path": ".claude/skills"
+      },
+      "description": "Rust Token Killer's engineering skills: TDD, triage, simplification, performance.",
+      "category": "Fundamentals",
+      "strict": false,
+      "skills": [
+        "./code-simplifier",
+        "./design-patterns",
+        "./issue-triage",
+        "./performance",
+        "./pr-triage",
+        "./rtk-tdd",
+        "./rtk-triage",
+        "./tdd-rust"
+      ],
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "find-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/skills.git",
+        "path": "skills/find-skills"
+      },
+      "description": "Finds and installs agent skills for a task.",
+      "category": "Fundamentals",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "herdr-core",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/herdrdev/herdr-core.git",
+        "path": "skills/herdr-core"
+      },
+      "description": "Drive the Herdr terminal workspace manager from an agent.",
+      "category": "Fundamentals",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "red-team-skills",
+      "source": {
+        "source": "github",
+        "repo": "SnailSploit/Claude-Red"
+      },
+      "description": "The whole Claude-Red repo: offensive-security skills for authorised testing and CTFs.",
+      "category": "Security",
+      "tags": [
+        "full-repo"
+      ]
+    },
+    {
+      "name": "sickn33-3d-scroll",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/sickn33/agentic-awesome-skills.git",
+        "path": "skills"
+      },
+      "description": "3D web experience and scroll experience skills (from vibeship-spawner-skills).",
+      "category": "Design Advanced",
+      "strict": false,
+      "skills": [
+        "./3d-web-experience",
+        "./scroll-experience"
+      ],
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "scenario-blender",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/scenario-labs/skills.git",
+        "path": "skills/dcc/blender"
+      },
+      "description": "Scenario's Blender skills: export, geometry nodes, hard surface, lighting, texturing, UV baking.",
+      "category": "Content Creation",
+      "strict": false,
+      "skills": [
+        "./scenario-blender-expert",
+        "./scenario-blender-export",
+        "./scenario-blender-geometry-nodes",
+        "./scenario-blender-hard-surface",
+        "./scenario-blender-lighting-rendering",
+        "./scenario-blender-texturing-shading",
+        "./scenario-blender-uv-baking"
+      ],
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "samber-copywriting",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/samber/cc-skills.git",
+        "path": "skills"
+      },
+      "description": "Copywriting: prose creator and tone-of-voice creator.",
+      "category": "Marketing & Strategy",
+      "strict": false,
+      "skills": [
+        "./copywriting-prose-creator",
+        "./copywriting-tone-of-voice-creator"
+      ],
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "dev-event-organizer-skills",
+      "source": {
+        "source": "github",
+        "repo": "samber/dev-event-organizer-skills"
+      },
+      "description": "Conference, meetup and hackathon operations: positioning, landing page, marketing plan, attendee emails, accessibility.",
+      "category": "Marketing & Strategy",
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "keyword-research",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/aaron-he-zhu/aaron-marketing-skills.git",
+        "path": "seo-geo/survey/keyword-research"
+      },
+      "description": "Keyword research for SEO and GEO.",
+      "category": "Marketing & Strategy",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "dataforseo-toolkit",
+      "source": {
+        "source": "github",
+        "repo": "dataforseo/dataforseo-toolkit-skill"
+      },
+      "description": "DataForSEO API toolkit for SERP, keyword and backlink data. Needs a DataForSEO account.",
+      "category": "Marketing & Strategy",
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "local-seo-manager",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alirezarezvani/claude-skills.git",
+        "path": "marketing-skill/skills/local-seo-manager"
+      },
+      "description": "Local SEO: listings, citations, reviews.",
+      "category": "Marketing & Strategy",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "elevenlabs-speech-to-text",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/elevenlabs/skills.git",
+        "path": "speech-to-text"
+      },
+      "description": "Transcribe audio with ElevenLabs Scribe. Needs an ElevenLabs API key.",
+      "category": "Content Creation",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "remotion-motion-graphics",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/haidrrrry/claude-remotion-skill.git",
+        "path": "remotion-motion-graphics"
+      },
+      "description": "Remotion motion-graphics rules: easing, timing, composition.",
+      "category": "Content Creation",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "scrittura-italiana",
+      "source": {
+        "source": "github",
+        "repo": "hypnosdesign/claude-skill-scrittura-italiana"
+      },
+      "description": "Italian writing skill against AI-sounding prose (CC-BY-SA-4.0, pointer only).",
+      "category": "Content Creation",
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "blender-3d",
+      "source": "./plugins/blender-3d",
+      "description": "Blender 5 agent skills: core bpy workflow, lighting, PBR, texturing, simulation, rendering, geometry nodes, camera work, procedural machines.",
+      "category": "Design Advanced"
+    },
+    {
+      "name": "web3d-craft",
+      "source": "./plugins/web3d-craft",
+      "description": "Awwwards-grade 3D and scroll sites: WebGL shaders, scroll choreography, section cloning, Inspira UI.",
+      "category": "Design Advanced"
+    },
+    {
+      "name": "marketing-local",
+      "source": "./plugins/marketing-local",
+      "description": "Italian-market marketing: conversion copy, CRO and product-marketing context.",
+      "category": "Marketing & Strategy",
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "content-local",
+      "source": "./plugins/content-local",
+      "description": "Italian humanizer, storytelling, LinkedIn roast and Higgsfield generation.",
+      "category": "Content Creation",
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "ctf-security",
+      "source": "./plugins/ctf-security",
+      "description": "CTF toolkit: crypto (RSA, classical ciphers, ROT) and pwn (stack, memory) methodology.",
+      "category": "Security",
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "workflow-local",
+      "source": "./plugins/workflow-local",
+      "description": "Own workflow skills: root via pkexec, second brain, councils, persuasion, Herdr app, Packet Tracer.",
+      "category": "Fundamentals",
+      "tags": [
+        "bonus"
+      ]
+    },
+    {
+      "name": "frontend-atlas",
+      "source": "./plugins/frontend-atlas",
+      "description": "Verified 2026 implementation cookbook for Awwwards-grade front ends: 474 recipes.",
+      "category": "Design"
+    },
+    {
+      "name": "taste-variants",
+      "source": "./plugins/taste-variants",
+      "description": "Design-taste variants: GPT taste, minimalist, brutalist, high-end visual design, Stitch, redesign, brandkit.",
+      "category": "Design"
+    },
+    {
+      "name": "legacy-workflow",
+      "source": "./plugins/legacy-workflow",
+      "description": "Workflow skills dropped from their upstreams: cso, investigate, checkpoint, paseo-loop, write-a-skill.",
+      "category": "Fundamentals",
+      "tags": [
+        "bonus"
       ]
     }
   ]

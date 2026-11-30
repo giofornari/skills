@@ -105,6 +105,8 @@ Nel pack c'è anche `claude-mem`. Viene dal suo marketplace (`thedotmack`), elen
 | [`benjitaylor-skills`](https://github.com/benjitaylor/skills) | Stageshow: interfacce di prodotto finte ma credibili, come immagini fisse, card di funzionalità, demo con cursore e bento grid, in React | 1 skill | ~160 |
 | [`awwwards-mcp`](./plugins/awwwards-mcp) | Awwwards MCP: ispirazione di design dai siti premiati, con screenshot reali, DNA del design e catture dal vivo | MCP | ~0 |
 | [`awwwards-skills`](https://github.com/INSANE0777/awwwards-skills) | Skill per awwwards-mcp: ricreare un sito, studio del movimento, ciclo per sezioni, DESIGN.md, setup e riparazione | 8 skill | ~933 |
+| [`frontend-atlas`](./plugins/frontend-atlas) | Ricettario di implementazione 2026 verificato per front end da Awwwards: 474 ricette | 1 skill | ~400 |
+| [`taste-variants`](./plugins/taste-variants) | Varianti di design taste: GPT taste, minimalista, brutalista, high-end visual design, Stitch, redesign, brandkit | 10 skill | ~1,010 |
 
 ### Design Advanced
 
@@ -116,6 +118,8 @@ Nel pack c'è anche `claude-mem`. Viene dal suo marketplace (`thedotmack`), elen
 | [`ux-heuristics`](https://github.com/wondelai/skills/tree/HEAD/ux-heuristics) | Valuta e migliora l'usabilità di un'interfaccia con l'analisi euristica | 1 skill | ~157 |
 | [`steve-jobs-design-review`](https://github.com/wondelai/skills/tree/HEAD/steve-jobs-design-review) | Rivede design, prodotti e funzioni con gli standard di Steve Jobs: semplicità spietata, focus, eccellenza end-to-end | 1 skill | ~221 |
 | [`hallmark`](https://github.com/Nutlope/hallmark/tree/HEAD/skills) | Skill di design contro l'estetica anonima dell'AI | 1 skill | ~69 |
+| [`web3d-craft`](./plugins/web3d-craft) | Siti 3D e scroll da Awwwards: shader WebGL, coreografia dello scroll, clonazione di sezioni, Inspira UI | 7 skill | ~1,850 |
+| [`blender-3d`](./plugins/blender-3d) | Skill Blender 5: flusso bpy, luci, PBR, texturing, simulazioni, render, geometry nodes, camera, macchine procedurali | 11 skill | ~2,110 |
 
 ### Learning
 
@@ -177,6 +181,35 @@ Nel pack c'è anche `claude-mem`. Viene dal suo marketplace (`thedotmack`), elen
 | [`sales-influence`](https://github.com/wondelai/skills) | Framework di vendita e persuasione: psicologia dell'influenza di Cialdini, Predictable Revenue, Made to Stick, $100M Offers | 4 skill | ~694 |
 | [`marketing-skills`](https://github.com/coreyhaines31/marketingskills) | Skill di marketing: CRO, copywriting, SEO e altro | 52 skill | ~10.629 |
 | [`sales-skills`](https://github.com/louisblythe/Sales-Skills) | Skill di vendita per SDR, AE e responsabili commerciali: prospecting, discovery, gestione delle obiezioni, negoziazione, pipeline, bot SDR | 122 skill | ~10.038 |
+
+## Altro da questa macchina
+
+Fuori dai pack, si installano uno per uno. Cloud e Security non hanno ancora un pack. I token sono misurati solo per i plugin locali.
+
+| Plugin | Cosa fa | Categoria |
+|---|---|---|
+| [`aws-core`](https://github.com/aws/agent-toolkit-for-aws/tree/HEAD/plugins/aws-core) | Skill AWS: CDK, CloudFormation, IAM, serverless, database, rete, osservabilità, Bedrock, Well-Architected | Cloud |
+| [`gstack`](https://github.com/garrytan/gstack) | Skill di workflow di gstack (Garry Tan): revisione dei piani, QA, code review, ship e deploy, design review. Browse e QA richiedono il setup di gstack | Fundamentals |
+| [`paseo-skills`](https://github.com/getpaseo/paseo/tree/HEAD/skills) | Orchestrazione di agenti con Paseo: passaggio di consegne, consulenti e comitati di agenti | Fundamentals |
+| [`rtk-skills`](https://github.com/rtk-ai/rtk/tree/HEAD/.claude/skills) | Skill di ingegneria di Rust Token Killer: TDD, triage, semplificazione, performance | Fundamentals |
+| [`find-skills`](https://github.com/vercel-labs/skills/tree/HEAD/skills/find-skills) | Trova e installa skill per un compito | Fundamentals |
+| [`herdr-core`](https://github.com/herdrdev/herdr-core/tree/HEAD/skills/herdr-core) | Pilota da un agente il gestore di workspace da terminale Herdr | Fundamentals |
+| [`red-team-skills`](https://github.com/SnailSploit/Claude-Red) | L'intero repo Claude-Red: skill di sicurezza offensiva per test autorizzati e CTF | Security |
+| [`sickn33-3d-scroll`](https://github.com/sickn33/agentic-awesome-skills/tree/HEAD/skills) | Skill per esperienze web 3D e scroll (da vibeship-spawner-skills) | Design Advanced |
+| [`scenario-blender`](https://github.com/scenario-labs/skills/tree/HEAD/skills/dcc/blender) | Skill Blender di Scenario: export, geometry nodes, hard surface, luci, texturing, UV baking | Content Creation |
+| [`samber-copywriting`](https://github.com/samber/cc-skills/tree/HEAD/skills) | Copywriting: creatore di prosa e di tono di voce | Marketing & Strategy |
+| [`dev-event-organizer-skills`](https://github.com/samber/dev-event-organizer-skills) | Operazioni per conferenze, meetup e hackathon: posizionamento, landing page, piano marketing, email, accessibilità | Marketing & Strategy |
+| [`keyword-research`](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/HEAD/seo-geo/survey/keyword-research) | Keyword research per SEO e GEO | Marketing & Strategy |
+| [`dataforseo-toolkit`](https://github.com/dataforseo/dataforseo-toolkit-skill) | Toolkit API DataForSEO per dati SERP, keyword e backlink. Serve un account DataForSEO | Marketing & Strategy |
+| [`local-seo-manager`](https://github.com/alirezarezvani/claude-skills/tree/HEAD/marketing-skill/skills/local-seo-manager) | SEO locale: schede, citazioni, recensioni | Marketing & Strategy |
+| [`elevenlabs-speech-to-text`](https://github.com/elevenlabs/skills/tree/HEAD/speech-to-text) | Trascrizione audio con ElevenLabs Scribe. Serve una chiave API ElevenLabs | Content Creation |
+| [`remotion-motion-graphics`](https://github.com/haidrrrry/claude-remotion-skill/tree/HEAD/remotion-motion-graphics) | Regole Remotion per motion graphics: easing, tempi, composizione | Content Creation |
+| [`scrittura-italiana`](https://github.com/hypnosdesign/claude-skill-scrittura-italiana) | Scrittura italiana contro la prosa che suona da IA (CC-BY-SA-4.0, solo puntatore) | Content Creation |
+| [`marketing-local`](./plugins/marketing-local) | Marketing per il mercato italiano: copy di conversione, CRO e contesto di product marketing | Marketing & Strategy (~630 tokens) |
+| [`content-local`](./plugins/content-local) | Umanizzatore italiano, storytelling, LinkedIn roast e generazione con Higgsfield | Content Creation (~1,270 tokens) |
+| [`ctf-security`](./plugins/ctf-security) | Kit CTF: metodologia crypto (RSA, cifrari classici, ROT) e pwn (stack, memoria) | Security (~1,790 tokens) |
+| [`workflow-local`](./plugins/workflow-local) | Skill di workflow personali: root via pkexec, secondo cervello, consigli, persuasione, app Herdr, Packet Tracer | Fundamentals (~900 tokens) |
+| [`legacy-workflow`](./plugins/legacy-workflow) | Skill di workflow rimosse dai rispettivi upstream: cso, investigate, checkpoint, paseo-loop, write-a-skill (~870 token) | Fundamentals |
 
 ## Prerequisiti
 

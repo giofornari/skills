@@ -1,0 +1,8 @@
+{
+  "name": "legacy-workflow",
+  "description": "Workflow skills dropped from their upstreams but still useful: cso, investigate, checkpoint, paseo-loop, write-a-skill.",
+  "author": {
+    "name": "giofornari",
+    "url": "https://github.com/giofornari"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "ctf-security",
+  "description": "CTF toolkit: crypto (RSA, classical ciphers, ROT) and pwn (stack, memory exploitation) methodology.",
+  "author": {
+    "name": "giofornari",
+    "url": "https://github.com/giofornari"
+  }
+}

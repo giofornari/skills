@@ -1,0 +1,8 @@
+{
+  "name": "blender-3d",
+  "description": "Blender 5 agent skills: core bpy workflow, lighting, PBR, texturing, simulation, rendering, geometry nodes, camera work, procedural machines.",
+  "author": {
+    "name": "giofornari",
+    "url": "https://github.com/giofornari"
+  }
+}
