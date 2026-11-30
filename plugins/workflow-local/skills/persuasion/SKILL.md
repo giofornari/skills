@@ -16,13 +16,6 @@ allowed-tools:
   - Edit
   - Bash
   - Task
-triggers:
-  - "persuasion" in topic
-  - "negotiation" in topic
-  - "influence" in topic
-  - "selling" or "pitch" in topic
-  - "frame this message" or "draft outreach"
-  - high-stakes communication
 ---
 
 # Persuasion Communication Toolkit

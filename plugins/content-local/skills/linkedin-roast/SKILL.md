@@ -1,6 +1,6 @@
 ---
 name: linkedin-roast
-description: Roast a LinkedIn profile with five separate Claudes (a recruiter, a hiring manager, a founder, an expert in the owner's field and a peer), then fix it: a new headline, an About section with search keywords, every experience entry rewritten, a banner file and a headshot prompt. Use when the user types /linkedin-roast followed by a profile (a PDF path, pasted text or a screenshot), or asks to "roast my LinkedIn", "review my LinkedIn profile" or "fix my LinkedIn".
+description: "Roast a LinkedIn profile with five separate Claudes (a recruiter, a hiring manager, a founder, an expert in the owner's field and a peer), then fix it: a new headline, an About section with search keywords, every experience entry rewritten, a banner file and a headshot prompt. Use when the user types /linkedin-roast followed by a profile (a PDF path, pasted text or a screenshot), or asks to \"roast my LinkedIn\", \"review my LinkedIn profile\" or \"fix my LinkedIn\"."
 ---
 
 # /linkedin-roast

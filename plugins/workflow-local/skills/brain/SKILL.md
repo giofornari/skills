@@ -2,9 +2,9 @@
 name: brain
 description: |
   Capture and retrieval for the Notion second brain, across all four spaces
-  (raccolta, scuola, dcs, agenzia). "/brain cattura <thing>" saves one thought,
+  (raccolta, scuola, dcs, agenzia). "/brain cattura THING" saves one thought,
   idea, link or note as a Note row, or one owed thing as an Impegni row.
-  "/brain trova <query>" finds what is already in there.
+  "/brain trova QUERY" finds what is already in there.
   Use when: "salvami questo", "segnati che", "appuntati", "dove avevo scritto",
   "trova quella nota su", "cosa avevo salvato su".
 allowed-tools:
