@@ -82,7 +82,7 @@
     {
       "name": "4-pack-design-advanced",
       "source": "./plugins/4-pack-design-advanced",
-      "description": "Design Advanced: threejs-skills, ux-heuristics, steve-jobs-design-review, hallmark, web3d-craft, blender-3d",
+      "description": "Design Advanced: threejs-skills, ux-heuristics, steve-jobs-design-review, web3d-craft, blender-3d",
       "category": "Design Advanced",
       "tags": [
         "pack"
@@ -91,7 +91,6 @@
         "threejs-skills",
         "ux-heuristics",
         "steve-jobs-design-review",
-        "hallmark",
         "web3d-craft",
         "blender-3d"
       ]
@@ -560,7 +559,10 @@
       "skills": [
         "./hallmark"
       ],
-      "category": "Design Advanced"
+      "category": "Design Advanced",
+      "tags": [
+        "bonus"
+      ]
     },
     {
       "name": "understand-anything",
@@ -997,13 +999,78 @@
     {
       "name": "red-team-skills",
       "source": {
-        "source": "github",
-        "repo": "SnailSploit/Claude-Red"
+        "source": "git-subdir",
+        "url": "https://github.com/SnailSploit/Claude-Red.git",
+        "path": "Skills"
       },
-      "description": "The whole Claude-Red repo: offensive-security skills for authorised testing and CTFs.",
+      "description": "Claude-Red offensive-security skills for authorised testing and CTFs.",
       "category": "Security",
+      "strict": false,
+      "skills": [
+        "./active-directory/offensive-active-directory",
+        "./active-directory/offensive-netexec",
+        "./ai/offensive-ai-security",
+        "./api/offensive-api-security",
+        "./auth/offensive-jwt",
+        "./auth/offensive-oauth",
+        "./container/offensive-container-escape",
+        "./exploit-dev/offensive-basic-exploitation",
+        "./exploit-dev/offensive-crash-analysis",
+        "./exploit-dev/offensive-exploit-dev-course",
+        "./exploit-dev/offensive-exploit-development",
+        "./exploit-dev/offensive-mitigations",
+        "./exploit-dev/offensive-toctou",
+        "./fuzzing/offensive-bug-identification",
+        "./fuzzing/offensive-fuzzing-course",
+        "./fuzzing/offensive-fuzzing",
+        "./fuzzing/offensive-vuln-classes",
+        "./infrastructure/offensive-advanced-redteam",
+        "./infrastructure/offensive-edr-evasion",
+        "./infrastructure/offensive-initial-access",
+        "./infrastructure/offensive-keylogger-arch",
+        "./infrastructure/offensive-shellcode",
+        "./infrastructure/offensive-windows-boundaries",
+        "./infrastructure/offensive-windows-mitigations",
+        "./iot/offensive-iot",
+        "./mobile/offensive-mobile",
+        "./network/offensive-network-attacks",
+        "./post-exploitation/offensive-lateral-movement",
+        "./recon/offensive-osint-methodology",
+        "./recon/offensive-osint",
+        "./utility/offensive-fast-checking",
+        "./utility/offensive-reporting",
+        "./web/offensive-business-logic",
+        "./web/offensive-deserialization",
+        "./web/offensive-file-upload",
+        "./web/offensive-idor",
+        "./web/offensive-open-redirect",
+        "./web/offensive-parameter-pollution",
+        "./web/offensive-race-condition",
+        "./web/offensive-rce",
+        "./web/offensive-request-smuggling",
+        "./web/offensive-sqli",
+        "./web/offensive-ssrf",
+        "./web/offensive-ssti",
+        "./web/offensive-waf-bypass",
+        "./web/offensive-xss",
+        "./web/offensive-xxe",
+        "./wireless/offensive-bluetooth-ble",
+        "./wireless/offensive-bluetooth-classic",
+        "./wireless/offensive-deauth-disassoc",
+        "./wireless/offensive-evil-twin",
+        "./wireless/offensive-krack-fragattacks",
+        "./wireless/offensive-lorawan-sub-ghz",
+        "./wireless/offensive-wifi-recon",
+        "./wireless/offensive-wifi",
+        "./wireless/offensive-wpa-enterprise",
+        "./wireless/offensive-wpa2-psk",
+        "./wireless/offensive-wpa3-sae",
+        "./wireless/offensive-wps",
+        "./wireless/offensive-z-wave",
+        "./wireless/offensive-zigbee-thread-matter"
+      ],
       "tags": [
-        "full-repo"
+        "bonus"
       ]
     },
     {
@@ -1068,13 +1135,91 @@
     {
       "name": "dev-event-organizer-skills",
       "source": {
-        "source": "github",
-        "repo": "samber/dev-event-organizer-skills"
+        "source": "git-subdir",
+        "url": "https://github.com/samber/dev-event-organizer-skills.git",
+        "path": "skills"
       },
       "description": "Conference, meetup and hackathon operations: positioning, landing page, marketing plan, attendee emails, accessibility.",
       "category": "Marketing & Strategy",
       "tags": [
         "bonus"
+      ],
+      "strict": false,
+      "skills": [
+        "./corporate-event-strategy",
+        "./cross-event-promotion",
+        "./dev-event-career",
+        "./dev-event-hiring",
+        "./dev-event-kickoff",
+        "./event-accessibility-inclusion",
+        "./event-attendee-email-sequences",
+        "./event-attendee-experience",
+        "./event-b2b-matchmaking",
+        "./event-booth-experience",
+        "./event-budget",
+        "./event-cfp-design",
+        "./event-code-of-conduct",
+        "./event-comms-channels",
+        "./event-community-building",
+        "./event-content-repurposing",
+        "./event-continuous-improvement",
+        "./event-cultural-identity",
+        "./event-date-selection",
+        "./event-debrief",
+        "./event-feedback",
+        "./event-first-edition",
+        "./event-format-selection",
+        "./event-growth-strategy",
+        "./event-hospitality",
+        "./event-landing-page",
+        "./event-learning-expedition-design",
+        "./event-market-fit",
+        "./event-marketing-plan",
+        "./event-media-partnerships",
+        "./event-no-show-management",
+        "./event-official-social-program",
+        "./event-planning-timeline",
+        "./event-portfolio-strategy",
+        "./event-positioning",
+        "./event-press-relations",
+        "./event-production",
+        "./event-registration-forecast",
+        "./event-risk-management",
+        "./event-run-of-show",
+        "./event-schedule-design",
+        "./event-side-event-coordination",
+        "./event-social-media",
+        "./event-speaker-coaching",
+        "./event-speaker-cold-outreach",
+        "./event-speaker-experience",
+        "./event-speaker-sourcing",
+        "./event-sponsor-agreement",
+        "./event-sponsor-fulfillment",
+        "./event-sponsor-outreach",
+        "./event-sponsor-pricing",
+        "./event-sponsor-prospectus",
+        "./event-sponsor-renewal",
+        "./event-sponsor-value-proposition",
+        "./event-sustainability-plan",
+        "./event-talk-selection",
+        "./event-team-structure",
+        "./event-ticket-pricing",
+        "./event-vendor-sourcing",
+        "./event-venue-sourcing",
+        "./event-vip-management",
+        "./event-vip-social-program",
+        "./event-volunteer-experience",
+        "./event-volunteers",
+        "./hackathon-brief-design",
+        "./hackathon-cash-prize",
+        "./hackathon-judging",
+        "./hackathon-mentoring",
+        "./hackathon-team-formation",
+        "./hybrid-event-design",
+        "./startup-pitch-contest",
+        "./tech-podcast-youtube-channel",
+        "./virtual-event-production",
+        "./workshop-program-design"
       ]
     },
     {
@@ -1104,6 +1249,10 @@
       "category": "Marketing & Strategy",
       "tags": [
         "bonus"
+      ],
+      "strict": false,
+      "skills": [
+        "./"
       ]
     },
     {

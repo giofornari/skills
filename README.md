@@ -27,7 +27,7 @@ The skills, MCP servers and tools I use with Claude Code and Claude Desktop, sor
 | `1-pack-fundamentals` | Working method, planning, debugging, code intelligence | ~3,704 |
 | `2-pack-context-memory` | Memory across sessions, lighter context | ~3,710 |
 | `3-pack-design` | Interface design, taste, copy that sticks | ~5,827 |
-| `4-pack-design-advanced` | 3D, UX heuristics, design review | ~5,441 |
+| `4-pack-design-advanced` | 3D, UX heuristics, design review | ~5,372 |
 | `5-pack-learning` | Understand codebases, make slides and diagrams | ~1,648 |
 | `6-pack-research` | Web search, scraping, browsing | ~1,214 |
 | `7-pack-content-creation` | Video, motion graphics, platform content | ~8,578 |
@@ -117,7 +117,7 @@ An entry is a **pack** (an empty plugin whose `dependencies` are its members), t
 | [`threejs-skills`](https://github.com/CloudAI-X/threejs-skills) | Three.js: scene, geometry, materials, shaders, animation, postprocessing, React Three Fiber | 13 skills | ~1,034 |
 | [`ux-heuristics`](https://github.com/wondelai/skills/tree/HEAD/ux-heuristics) | Evaluate and improve interface usability using heuristic analysis | 1 skill | ~157 |
 | [`steve-jobs-design-review`](https://github.com/wondelai/skills/tree/HEAD/steve-jobs-design-review) | Review designs, products, and features with Steve Jobs' standards: ruthless simplicity, focus, and end-to-end excellence | 1 skill | ~221 |
-| [`hallmark`](https://github.com/Nutlope/hallmark/tree/HEAD/skills) | Anti-AI-slop design skill | 1 skill | ~69 |
+| [`hallmark`](https://github.com/Nutlope/hallmark/tree/HEAD/skills) | Anti-AI-slop design skill | 1 skill | ~69 (not in the pack: its description breaks Claude.ai validation) |
 | [`web3d-craft`](./plugins/web3d-craft) | Awwwards-grade 3D and scroll sites: WebGL shaders, scroll choreography, section cloning, Inspira UI | 7 skills | ~1,850 |
 | [`blender-3d`](./plugins/blender-3d) | Blender 5 agent skills: core bpy workflow, lighting, PBR, texturing, simulation, rendering, geometry nodes, camera work, procedural machines | 11 skills | ~2,110 |
 

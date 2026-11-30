@@ -117,7 +117,7 @@ Nel pack c'è anche `claude-mem`. Viene dal suo marketplace (`thedotmack`), elen
 | [`threejs-skills`](https://github.com/CloudAI-X/threejs-skills) | Three.js: scena, geometrie, materiali, shader, animazione, postprocessing, React Three Fiber | 13 skill | ~1.034 |
 | [`ux-heuristics`](https://github.com/wondelai/skills/tree/HEAD/ux-heuristics) | Valuta e migliora l'usabilità di un'interfaccia con l'analisi euristica | 1 skill | ~157 |
 | [`steve-jobs-design-review`](https://github.com/wondelai/skills/tree/HEAD/steve-jobs-design-review) | Rivede design, prodotti e funzioni con gli standard di Steve Jobs: semplicità spietata, focus, eccellenza end-to-end | 1 skill | ~221 |
-| [`hallmark`](https://github.com/Nutlope/hallmark/tree/HEAD/skills) | Skill di design contro l'estetica anonima dell'AI | 1 skill | ~69 |
+| [`hallmark`](https://github.com/Nutlope/hallmark/tree/HEAD/skills) | Skill di design contro l'estetica anonima dell'AI | 1 skill | ~69 (fuori dal pack: la descrizione non passa la validazione di Claude.ai) |
 | [`web3d-craft`](./plugins/web3d-craft) | Siti 3D e scroll da Awwwards: shader WebGL, coreografia dello scroll, clonazione di sezioni, Inspira UI | 7 skill | ~1,850 |
 | [`blender-3d`](./plugins/blender-3d) | Skill Blender 5: flusso bpy, luci, PBR, texturing, simulazioni, render, geometry nodes, camera, macchine procedurali | 11 skill | ~2,110 |
 
