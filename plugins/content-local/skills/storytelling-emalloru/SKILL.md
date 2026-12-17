@@ -1,21 +1,21 @@
 ---
 name: storytelling-emalloru
 description: |
-  Scrive e struttura speech, interventi, presentazioni, pitch, script video, post narrativi e
-  racconti in italiano con le tecniche di storytelling di Emanuele Malloru ("Ema", canale YouTube
-  @emalloru), scegliendole in base all'obiettivo comunicativo: far ridere, commuovere, lanciare un
-  progetto, portare uno sponsor, difendersi da una critica, far riflettere, sostenere una causa e
-  chiedere un gesto, ripartire con un patto nuovo, tenere il pubblico per più incontri. Da usare
-  quando l'utente deve preparare uno speech, un keynote, l'apertura di una riunione o di una
-  presentazione aziendale, un pitch, uno script per YouTube o un racconto; quando chiede di
-  "raccontare come Ema" o "come Emanuele Malloru", di migliorare lo storytelling di un testo, di
-  scegliere la tecnica giusta per un obiettivo, o di aggiungere pause, silenzi, musica, slide nere
-  e cue a uno script.
+  Scrive e struttura speech, presentazioni, pitch, script video, post narrativi e racconti in
+  italiano con le tecniche di storytelling di Emanuele Malloru ("Ema", @emalloru), scelte in base
+  all'obiettivo: far ridere, commuovere, lanciare un progetto, portare uno sponsor, difendersi da una
+  critica, far riflettere, sostenere una causa, ripartire, tenere il pubblico per più incontri.
+  Include il metodo PAST (Place, Action, Speech, Thought, di Philipp Humm) per trasformare un
+  riassunto in una scena. Usala quando l'utente prepara uno speech, keynote, apertura di riunione,
+  pitch, workshop, script YouTube o racconto; vuole raccontare meglio un aneddoto, un'esperienza o
+  un caso, o dice che il racconto è piatto o noioso; chiede di "raccontare come Ema", di migliorare
+  lo storytelling di un testo, di scegliere la tecnica per un obiettivo, o di aggiungere pause,
+  silenzi, musica, slide nere e cue a uno script.
 ---
 
 # Storytelling alla Ema
 
-Ema non ha uno stile unico: ha una cassetta di tecniche e le assembla in base a cosa il racconto deve ottenere. Questa skill fa lo stesso: prima l'obiettivo, poi la ricetta, poi la scrittura in italiano parlato, poi la partitura dei silenzi.
+Ema non ha uno stile unico: ha una cassetta di tecniche e le assembla in base a cosa il racconto deve ottenere. Questa skill fa lo stesso: prima l'obiettivo, poi la ricetta, poi la scrittura in italiano parlato, poi la partitura dei silenzi. Dentro i momenti che contano si scende nella scena con il metodo PAST di Philipp Humm, e si rivive con i sensi e un significato come insegna Vinh Giang (non sono di Ema: `references/tecniche-scena-past.md`).
 
 Due regole valgono sempre:
 - **Si scrive in italiano parlato.** Molte tecniche (litote, alterati, passato remoto da parodia, parolaccia come ultimo gradino, idiomi letteralizzati) reggono solo in italiano. Non tradurre da modelli inglesi.
@@ -23,7 +23,7 @@ Due regole valgono sempre:
 
 Tre modi d'uso:
 - **Testo nuovo** (speech, pitch, script, post): tutti i passi, dall'1 al 6.
-- **Testo esistente da migliorare**: passo 1 sul testo (qual è l'obiettivo, cosa fa già), poi proponi 3-5 interventi, ognuno con la tecnica e il punto preciso in cui applicarla; riscrivi tenendo i fatti e la voce dell'autore, e chiudi con la checklist del passo 6.
+- **Testo esistente da migliorare**: passo 1 sul testo (qual è l'obiettivo, cosa fa già), poi cerca i riassunti da trasformare in scena (PAST), proponi 3-5 interventi, ognuno con la tecnica e il punto preciso in cui applicarla; riscrivi tenendo i fatti e la voce dell'autore, e chiudi con la checklist del passo 6.
 - **Domanda secca** ("quale tecnica uso per...?"): rispondi dalla tabella del passo 2 o da `references/obiettivi.md`, con uno schema da riempire e un esempio, senza scrivere tutto il discorso.
 
 ## Passo 1. Chiarire obiettivo, pubblico, formato, durata
@@ -39,7 +39,9 @@ Prima di scrivere serve una risposta a: **che cosa deve fare, pensare o sentire 
 | materiale vero: una storia, un errore, un numero, un documento, una persona da citare | le tecniche lavorano su fatti veri; senza, suonano come trucchi |
 | mezzi: slide, musica di sala, tecnico audio, telecomando | se non c'è nessuno al mixer, il silenzio contato sostituisce la musica |
 
-Se mancano dati, fai al massimo tre domande; altrimenti dichiara le ipotesi in una riga e procedi. **Non inventare fatti dell'utente**: dove manca un fatto (un numero, un nome, una data) lascia un segnaposto `[DA INSERIRE: ...]`.
+Se mancano dati, fai al massimo tre domande; altrimenti dichiara le ipotesi in una riga e procedi. **Non inventare fatti dell'utente**: dove manca un fatto (un numero, un nome, una data) lascia un segnaposto `[DA INSERIRE: ...]`. Per la scena, il materiale da chiedere è: dove eri, quando, cosa stava succedendo, chi ha detto cosa, cosa ti è passato per la testa. Battute e pensieri che ricostruisci tu per un fatto vero si marcano `[RICOSTRUITA: confermare]`.
+
+Se l'utente dice di non avere storie, cerca un momento quotidiano che gli ha fatto vedere qualcosa in modo diverso: il valore sta nello sguardo, non nell'impresa. E se deve solo rispondere a un "sì o no" con poco tempo, digli di rispondere secco, senza storia.
 
 ## Passo 2. Scegliere la ricetta dalla mappa degli obiettivi
 
@@ -55,7 +57,7 @@ Se mancano dati, fai al massimo tre domande; altrimenti dichiara le ipotesi in u
 | ripartire con un patto nuovo | la paura o il fallimento del ricominciare | l'annuncio trattato come una storia, con qualcuno che dubita | il patto in una formula con un numero, poi una battuta che lo abbassa | la tua credibilità |
 | tenere il pubblico per più incontri | ripresa dell'ultima battuta dell'incontro prima | ogni incontro chiude un arco piccolo, ne lascia aperto uno grande | un bivio detto a secco | la tua fallibilità |
 
-Per la ricetta completa in cinque mosse, i modelli di frase e la tabella "stessa tecnica, obiettivi diversi": `references/obiettivi.md`. Per un obiettivo solo informativo (aggiornamento di stato, formazione tecnica) la ricerca non ha un modello: prendi la struttura (domanda-esca, velocità, elenchi con impatto) e lascia fuori confessioni e parolacce.
+Per la ricetta completa in cinque mosse, i modelli di frase e la tabella "stessa tecnica, obiettivi diversi": `references/obiettivi.md`. Per un obiettivo solo informativo (aggiornamento di stato, formazione tecnica) la ricerca non ha un modello: prendi la struttura (domanda-esca, velocità, elenchi con impatto) e lascia fuori confessioni e parolacce. Per formazione e workshop usa il formato in fondo a `references/tecniche-scena-past.md`.
 
 ## Passo 3. Costruire apertura, cuore, chiusura
 
@@ -68,7 +70,18 @@ Per la ricetta completa in cinque mosse, i modelli di frase e la tabella "stessa
 | c'è una parola imbarazzante da far indovinare | frase sospesa, 2-3 secondi di vuoto, la slide completa |
 | il pubblico riconosce il fastidio | "Immagina che..." (tu) che poi si rivela "io" |
 | hai una mail, un messaggio, una frase di un cliente | leggi la voce di un altro, già a metà |
+| la storia ha un momento preciso | quando, dove, azione in corso ("Lo scorso luglio sono ai controlli, quando...") |
 | il racconto è una cronaca o un post-mortem | il timbro di luogo e data ("Torino, giovedì 12 marzo, ore 22:40") |
+
+**La scena (PAST).** Un momento che conta non si riassume ("è stata dura, ma ce l'ho fatta"), si rivive:
+- **Place**: il luogo, meglio con il quando, in poche parole. Nessuna cartolina.
+- **Action**: parti a cose già in moto, con verbi che si possono filmare; il contesto dopo, e poco.
+- **Speech**: le parole esatte invece di "era arrabbiato".
+- **Thought**: il pensiero grezzo di quell'istante ("sono morto") invece di "ero agitato".
+
+Scena al presente, **rivissuta e non riferita**: un dettaglio dei sensi (basta uno), l'emozione mostrata dal corpo e non nominata, sul palco il gesto che si faceva. Sulla riga più importante: attesa con un pensiero, pausa, la battuta, silenzio più lungo. Zoom su una scena ogni 2-3 minuti, il resto si riassume. Dettagli ed esempi: `references/tecniche-scena-past.md`.
+
+**Il significato.** Ogni storia deve rispondere a "perché me lo racconti?": finale, punto, cosa vuol dire per chi ascolta. In lezioni, workshop, riunioni, pitch di lavoro, colloqui e risposte a domande dillo chiaro ("Ve lo racconto perché..."). Nelle ricette di Ema il significato c'è lo stesso, ma smontato, delegato o in domanda.
 
 **Cuore.** Le mosse-firma, da scegliere (non tutte):
 - **Due domande.** Una domanda-esca concreta e con scadenza, chiusa entro un terzo e senza enfasi; la domanda vera arriva dopo, meglio se da un altro, e trova risposta nell'ultimo quinto.
@@ -81,7 +94,7 @@ Per la ricetta completa in cinque mosse, i modelli di frase e la tabella "stessa
 - **Una sola frase vera a secco**, al massimo una ogni 10 minuti e dopo 3-4 minuti di racconto che ti hanno dato il credito.
 - **Il pivot dichiarato** se la storia vera è un'altra ("Sto sbagliando storia."), con il dettaglio della seconda storia piantato nella prima metà.
 
-**Chiusura.** Tutte evitano la morale piena detta con sicurezza: cornice capovolta (la prima frase torna con una parola cambiata: scrivi la prima frase dopo l'ultima), morale detta e smontata, morale detta da un altro, coda deflattiva, gesto con istruzioni, bivio per i cicli. Dettagli: `references/tecniche-chiusure.md`.
+**Chiusura.** Le chiusure di Ema evitano la morale piena detta con sicurezza: cornice capovolta (la prima frase torna con una parola cambiata: scrivi la prima frase dopo l'ultima), morale detta e smontata, morale detta da un altro, coda deflattiva, gesto con istruzioni, bivio per i cicli. Dettagli: `references/tecniche-chiusure.md`.
 
 **Mappa del tempo per 10 minuti** (traduzione in minuti della ricerca; per 3 minuti, scala in proporzione e tieni solo apertura, una verità a secco, chiusura):
 
@@ -152,10 +165,13 @@ Prima di consegnare:
 7. Ogni battuta ha una frase lunga prima e tre secondi di vuoto dopo?
 8. La litote sta dove fa più male, seguita dal dato? La parolaccia (o il sostituto) solo come ultimo gradino?
 9. L'autoironia colpisce il sospetto giusto per l'obiettivo, e non la competenza su cui serve fiducia?
-10. La morale è smontata o detta da un altro? Nessuna morale piena su musica?
+10. Nelle ricette di Ema la morale è smontata o detta da un altro, e mai piena su musica? Nei contesti informativi e di lavoro è detta chiara?
 11. La frase d'apertura torna in chiusura, cambiata?
 12. Il gesto finale ha il dove, il quando e il con cosa? Nessun "se vi è piaciuto"?
 13. Ogni semina dichiarata ("ricordatevi questa slide") viene pagata?
+14. I momenti che contano sono scene (luogo, azione, parole, pensieri) e non riassunti? La scena parte senza preamboli di contesto?
+15. Si capisce cosa vuol dire la storia per chi ascolta, e la lezione discende davvero dai fatti?
+16. Battute e pensieri ricostruiti sono marcati, e nessuno è messo in bocca a una persona dove servono parole documentate?
 
 Anti-pattern:
 - **Tutto a secco, o tutto con la musica**: il contrasto sparisce.
@@ -167,6 +183,9 @@ Anti-pattern:
 - **Autoironia sulla cosa che regge la tesi** (il medico che scherza sulla diagnosi).
 - **Fatti inventati** per rendere la storia più forte: si sente, e brucia la fiducia.
 - **Cliffhanger su un intervento singolo**: sembra una promessa non mantenuta.
+- **Vista dall'elicottero**: "ho avuto un problema e l'ho superato" al posto del momento.
+- **Cartolina o curriculum in apertura** (il meteo, gli uccellini, i tre anni in azienda) prima che succeda qualcosa.
+- **Pensieri lucidati** ("ho colto un'opportunità di crescita"): nessuno pensa così.
 
 Quando non usare lo stile (o solo la struttura): pubblico freddo che non ti concede complicità (lascia lo spoiler nel titolo, riduci le battute); contesti formali o di responsabilità, come un consiglio o un cliente in crisi (tieni la struttura, togli l'autoironia sul risultato); racconti in cui la sorpresa è il valore (un'inchiesta, un mistero); temi di lutto o di persone fragili senza il loro consenso.
 
@@ -176,7 +195,7 @@ Consegna lo script così:
 - testo da dire, a blocchi, con i cue in maiuscolo tra quadre e le pause in secondi;
 - durata stimata (Ema parla in media a 124-141 parole al minuto: per uno speech conta circa 130 parole al minuto, più le pause scritte);
 - sotto ogni blocco, in una riga, le tecniche usate (come in `references/esempi.md`);
-- segnaposti `[DA INSERIRE: ...]` per i fatti che l'utente non ha dato;
+- segnaposti `[DA INSERIRE: ...]` per i fatti che l'utente non ha dato, e `[RICOSTRUITA: confermare]` sulle battute e i pensieri che hai ricostruito;
 - se l'utente lo chiede, una versione per il video (con i dB) e una per il palco (con slide e silenzi).
 
 ## La firma di Ema in 10 punti
@@ -198,6 +217,7 @@ Consegna lo script così:
 |---|---|
 | `references/obiettivi.md` | hai l'obiettivo e ti serve la ricetta completa; devi vendere, portare uno sponsor, difenderti o sostenere una causa (lì ci sono le tecniche specifiche); vuoi la tabella "stessa tecnica, obiettivi diversi" |
 | `references/tecniche-aperture-e-titoli.md` | scrivi la prima frase, il primo minuto o il titolo dell'intervento |
+| `references/tecniche-scena-past.md` | racconti un episodio, un testo è un riassunto piatto, devi scrivere dialoghi o pensieri, dare un significato, rispondere a una domanda con una storia, preparare un workshop o una lezione |
 | `references/tecniche-struttura-e-tensione.md` | costruisci l'arco: due domande, esito in vetrina, pivot, voce di poi, numeri, ellissi, cornici, cicli di incontri |
 | `references/tecniche-persone-e-pubblico.md` | lavori su autoironia, obiezioni, personaggi, chi dice la morale, tu/voi/noi, richiami |
 | `references/tecniche-lingua-italiana.md` | rifinisci le frasi: registro, parolacce, alterati, idiomi, ritmo, litote, triadi, anafore, velocità |
@@ -205,4 +225,4 @@ Consegna lo script così:
 | `references/tecniche-chiusure.md` | scrivi l'ultimo minuto |
 | `references/esempi.md` | vuoi vedere tre testi completi costruiti con la skill, con le tecniche annotate |
 
-Fonte: la ricerca completa (62 video, 80 findings con citazioni e timestamp, sintesi su evoluzione, obiettivi e playbook) è nel repository GitHub `franciuto/ai-final-boss`, cartella `r&d/storytelling-emalloru`.
+Fonte: la ricerca completa (62 video, 80 findings con citazioni e timestamp, sintesi su evoluzione, obiettivi e playbook) è nel repository GitHub `franciuto/ai-final-boss`, cartella `r&d/storytelling-emalloru`. Il metodo PAST viene invece da Philipp Humm (https://youtu.be/YtkrIaONxu0); sensi, rivivere, significato e quando raccontare da Vinh Giang (https://youtu.be/5HfeNDleTS4).
